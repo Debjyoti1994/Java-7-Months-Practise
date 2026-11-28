@@ -36,7 +36,7 @@ abstract class Point implements Mappable {
 
      @Override
      public void render() {
-          System.out.println("RENDER"+this+" as POINT+ ("+location()+")");
+          System.out.println("RENDER "+this+" as POINT"+" ("+location()+")");
      }
 }
 
@@ -57,6 +57,6 @@ abstract class Line implements Mappable {
 
      @Override
      public void render() {
-          System.out.println("RENDER"+this+" as LINE+ ("+location()+")");
+          System.out.println("RENDER "+this+" as LINE"+" ("+location()+")");
      }
 }

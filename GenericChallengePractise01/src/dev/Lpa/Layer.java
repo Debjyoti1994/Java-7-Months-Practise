@@ -6,20 +6,17 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Layer<T extends Mappable>{
-    private List<T>layerElements=new ArrayList<>();
+    private List<T>layerElements;
 
-    public Layer() {
+    public Layer(T[] layerElements) {
+        this.layerElements = new ArrayList<T>(List.of(layerElements));
     }
-
-    public Layer(List<T> layerElements) {
-        this.layerElements = layerElements;
-    }
-    public void addElements(T Element){
-        layerElements.add(Element);
+    public void addElements(T... elements){
+        layerElements.addAll(List.of(elements));
     }
     public void renderLayer(){
-        for(var e:layerElements){
-            e.render();
+        for(T element:layerElements){
+            element.render();
         }
     }
 }

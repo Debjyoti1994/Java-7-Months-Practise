@@ -10,6 +10,15 @@ for (var i:others){
             (val==0?"==":(val<0)?"<":">"),i,val);
 
 }
+//Comparing String
+        String banana="banana";
+String[]fruit={"apple","banana","pear","BANANA"};
+for(String s:fruit){
+    int val=banana.compareTo(s);
+    System.out.printf("%s %s %s: compareTo=%d%n",banana,
+            (val==0?"==":(val<0)?"<":">"),s,val);
+
+}
 
     }
 }

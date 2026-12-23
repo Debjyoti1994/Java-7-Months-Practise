@@ -33,10 +33,11 @@ Student[]students={new Student("Zach"),new Student("Tim"),
 new Student("Ann")};
 Arrays.sort(students);
         System.out.println(Arrays.toString(students));
+        System.out.println("result ="+tim.compareTo("Mary"));
 
     }
 }
-class Student{
+class Student implements Comparable {
 
     private String name;
 
@@ -47,4 +48,11 @@ class Student{
     @Override
     public String toString() {
         return  name;    }
+
+    @Override
+    public int compareTo(Object o) {
+        Student other=(Student)o;
+//        System.out.println("Other Name="+other.name);
+        return name.compareTo(other.name);
+    }
 }
